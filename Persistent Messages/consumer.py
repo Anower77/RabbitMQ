@@ -3,6 +3,8 @@ import time
 import os
 
 
+import utils.transport
+import utils.session
 # Connect to RabbitMQ
 connection = pika.BlockingConnection(
     pika.ConnectionParameters("localhost")
