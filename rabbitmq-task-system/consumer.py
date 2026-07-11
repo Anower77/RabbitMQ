@@ -1,6 +1,8 @@
 import pika
 import time
 
+import utils.transport
+import utils.session
 connection = pika.BlockingConnection(pika.ConnectionParameters("localhost"))
 
 channel = connection.channel()
